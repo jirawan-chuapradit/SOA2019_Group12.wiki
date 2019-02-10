@@ -22,6 +22,7 @@
         * [end point/service หน้าบทความแนะนำ](https://github.com/jirawan-chuapradit/SOA2019_Group12/wiki/end-point-service-%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%E0%B8%9A%E0%B8%97%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B9%81%E0%B8%99%E0%B8%B0%E0%B8%99%E0%B8%B3)
 
         * [end point/service หน้าสมัครบัญชีผู้ใช้](https://github.com/jirawan-chuapradit/SOA2019_Group12/wiki/end-point-service-%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%E0%B8%AA%E0%B8%A1%E0%B8%B1%E0%B8%84%E0%B8%A3%E0%B8%9A%E0%B8%B1%E0%B8%8D%E0%B8%8A%E0%B8%B5%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B9%83%E0%B8%8A%E0%B9%89)
+        * [end point/service หน้าค้นหาวิชา](https://github.com/jirawan-chuapradit/SOA2019_Group12/wiki/end-point-service-%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%E0%B8%84%E0%B9%89%E0%B8%99%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%8A%E0%B8%B2)
 
 
 
