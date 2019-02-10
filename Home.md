@@ -19,6 +19,8 @@
 
 5. Service
     * End point/ Service
+        * หน้าบทความแนะนำ
+        * หน้าสมัครบัญชีผู้ใช้
     * Data storage 
 
 
