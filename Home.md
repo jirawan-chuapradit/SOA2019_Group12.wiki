@@ -38,6 +38,7 @@
 * [Find Subjects](https://github.com/jirawan-chuapradit/SOA2019_Group12/wiki/sequence-diagram-find-subjects)
 * [Forget Password](https://github.com/jirawan-chuapradit/SOA2019_Group12/wiki/sequence-diagram-forget-Password)
 * [Login](https://github.com/jirawan-chuapradit/SOA2019_Group12/wiki/sequence-diagram-login)
+* [Register](https://github.com/jirawan-chuapradit/SOA2019_Group12/wiki/sequence-diagram-register)
 
 
 
