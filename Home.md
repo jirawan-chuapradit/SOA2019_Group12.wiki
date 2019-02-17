@@ -39,6 +39,8 @@
 * [Forget Password](https://github.com/jirawan-chuapradit/SOA2019_Group12/wiki/sequence-diagram-forget-Password)
 * [Login](https://github.com/jirawan-chuapradit/SOA2019_Group12/wiki/sequence-diagram-login)
 * [Register](https://github.com/jirawan-chuapradit/SOA2019_Group12/wiki/sequence-diagram-register)
-
+* [Comment](https://github.com/jirawan-chuapradit/SOA2019_Group12/wiki/Sequence-Diagram-Comment)
+* [Create Article](https://github.com/jirawan-chuapradit/SOA2019_Group12/wiki/Sequence-Diagram-Create-Article)
+* [Recommend Article](https://github.com/jirawan-chuapradit/SOA2019_Group12/wiki/Sequence-Diagram-Recommend-Article)
 
 
