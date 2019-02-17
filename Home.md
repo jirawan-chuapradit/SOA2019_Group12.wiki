@@ -35,7 +35,8 @@
 6.sequence diagram
 
    * [Matching](https://github.com/jirawan-chuapradit/SOA2019_Group12/wiki/sequence-diagram-Matching)
-* [Find subjects](https://github.com/jirawan-chuapradit/SOA2019_Group12/wiki/sequence-diagram-find-subjects)
+* [Find Subjects](https://github.com/jirawan-chuapradit/SOA2019_Group12/wiki/sequence-diagram-find-subjects)
+* [Forget Password](https://github.com/jirawan-chuapradit/SOA2019_Group12/wiki/sequence-diagram-forget-Password)
 
 
 
