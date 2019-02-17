@@ -1,0 +1,1 @@
+![recommend](https://github.com/jirawan-chuapradit/SOA2019_Group12/blob/master/images/sequence%20diagram/sequence_diagram-recommend%20article%20.svg)
