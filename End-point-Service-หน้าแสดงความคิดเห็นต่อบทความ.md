@@ -30,4 +30,4 @@ Service: Article Service
 |------|-------|--------|---------| -------- |
 | Pass | ความคิดเห็น | ความคิดเห็นในบทความ | Comment | Comment created |
 | Fail | ความคิดเห็น | Error Page | Comment | Error message |
----
+--- 
