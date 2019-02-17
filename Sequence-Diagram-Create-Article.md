@@ -1,0 +1,1 @@
+![createArticle](https://github.com/jirawan-chuapradit/SOA2019_Group12/blob/master/images/sequence%20diagram/sequence_diagram-create%20article.svg)
